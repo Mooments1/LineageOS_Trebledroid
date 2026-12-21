@@ -11,7 +11,7 @@ Images are in the GitHub Release:
 
 ## Credits
 
-- [kkhunter2](https://github.com/kkhunter2) — base GSI and patch set
+- [kkhunter2](https://github.com/kkhunter2) — patchs
 - [TrebleDroid](https://github.com/TrebleDroid) — Treble fixes
 - [LineageOS](https://lineageos.org/) — official GSI, base system
 
