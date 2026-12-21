@@ -1,6 +1,6 @@
 # LineageOS
 
-Vanilla LineageOS 24.0 GSI, built first of all for Unisoc chips.
+Vanilla LineageOS 24.0 GSI.
 
 ## Downloads
 
