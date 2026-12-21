@@ -1,18 +1,18 @@
 # LineageOS
 
-Vanilla LineageOS 23.2 GSI (Android 16 QPR2), built first of all for Unisoc chips.
+Vanilla LineageOS 24.0 GSI, built first of all for Unisoc chips.
 
 ## Downloads
 
 Images are in the GitHub Release:
 
-- `lineage-23.2-20261122-UNOFFICIAL-arm64_bvNE.img.xz` — EROFS
-- `lineage-23.2-20261122-UNOFFICIAL-arm64_bvN4.img.xz` — ext4
+- `lineage-24.0-20261217-UNOFFICIAL-arm64_bvNE.img.xz` — EROFS
+- `lineage-24.0-20261217-UNOFFICIAL-arm64_bvN4.img.xz` — ext4
 
 ## Credits
 
 - [kkhunter2](https://github.com/kkhunter2) — base GSI and patch set
 - [TrebleDroid](https://github.com/TrebleDroid) — Treble fixes
-- [Doze-off](https://github.com/Doze-off) — black screen workaround
+- [LineageOS](https://lineageos.org/) — official GSI, base system
 
 Thanks to everyone who helped along the way.
